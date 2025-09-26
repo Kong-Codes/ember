@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact · EMBER</title>
+  <link rel="stylesheet" href="/public/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="/">
+        <span class="brand-logo" aria-hidden="true"></span>
+        <span class="brand-name">EMBER</span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="/about.html">About</a>
+        <a href="/products.html">Products</a>
+        <a href="/contact.html" class="cta-btn">Contact Us</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="container grid-2">
+      <div>
+        <div class="eyebrow">Get in touch</div>
+        <h1>We'd love to hear from you</h1>
+        <p class="muted">Use the form to reach our team for orders, wholesale, or press. Prefer email or phone? Find details below.</p>
+        <div class="spacer-sm"></div>
+        <div class="card">
+          <p><strong>Email</strong><br/>hello@ember.studio</p>
+          <p><strong>Phone</strong><br/>+1 (332) 555‑0199</p>
+          <p><strong>Studio</strong><br/>126 Mercer St, New York, NY 10012</p>
+          <div class="socials">
+            <a href="#" aria-label="Instagram"><img src="/public/assets/images/icon-instagram.svg" alt="Instagram" />Instagram</a>
+            <a href="#" aria-label="Twitter"><img src="/public/assets/images/icon-twitter.svg" alt="Twitter" />Twitter</a>
+            <a href="#" aria-label="TikTok"><img src="/public/assets/images/icon-tiktok.svg" alt="TikTok" />TikTok</a>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <form data-form="contact">
+          <div class="row">
+            <div>
+              <label for="name">Full Name</label>
+              <input id="name" name="name" placeholder="Alex Morgan" required />
+            </div>
+            <div>
+              <label for="email">Email</label>
+              <input id="email" type="email" name="email" placeholder="you@example.com" required />
+            </div>
+          </div>
+          <label for="topic">Topic</label>
+          <select id="topic" name="topic">
+            <option>General</option>
+            <option>Order</option>
+            <option>Wholesale</option>
+            <option>Press</option>
+          </select>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" placeholder="How can we help?" required></textarea>
+          <div class="spacer-sm"></div>
+          <button class="cta-btn" type="submit">Send Message</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="container">
+      <h2>Visit us</h2>
+      <div class="spacer-sm"></div>
+      <div class="card">
+        <iframe
+          title="Map to EMBER Studio"
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3021.687036932892!2d-73.99964252350645!3d40.72279773722706!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259881d4d2a41%3A0x8c1a9f4c2e6dbb8!2sMercer%20St%2C%20New%20York%2C%20NY%2010012!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus"
+          width="100%" height="360" style="border:0;" allowfullscreen="" loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="brand"><span class="brand-logo" aria-hidden="true"></span><span class="brand-name">EMBER</span></div>
+        <div class="spacer-sm"></div>
+        <strong>All images are free images gotten from unsplash</strong>
+        <p class="subtle">Crafted in NYC · Shipping worldwide</p>
+        <p>The information provided on this website is intended for educational purposes only.
+While every effort has been made to ensure the accuracy and reliability of the content,
+the university does not guarantee its completeness or effectiveness. This website will be
+deactivated once the course is completed. Some images used on this site have been
+sourced from the internet and are included for educational and practice purposes only.
+If you are the copyright owner of any image and believe it has been used without proper
+attribution, please contact us, and we will make the necessary corrections.
+• The views expressed on this site do not necessarily reflect the official policies or
+positions of the university. The university is not responsible for any errors or omissions
+or the results obtained from using this information.
+• By using this website, you acknowledge and agree to these terms.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <div class="subtle"><a href="/about.html">About</a></div>
+        <div class="subtle"><a href="/products.html">Products</a></div>
+        <div class="subtle"><a href="/contact.html">Contact</a></div>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <div class="socials">
+          <a href="#" aria-label="Instagram"><img src="/public/assets/images/icon-instagram.svg" alt="Instagram" />Instagram</a>
+          <a href="#" aria-label="Twitter"><img src="/public/assets/images/icon-twitter.svg" alt="Twitter" />Twitter</a>
+          <a href="#" aria-label="TikTok"><img src="/public/assets/images/icon-tiktok.svg" alt="TikTok" />TikTok</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/public/app.js" defer></script>
+</body>
+</html>
+

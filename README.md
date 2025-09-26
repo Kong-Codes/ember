@@ -2,15 +2,6 @@
 
 A simple, static fashion brand site with Home, About, Products, and Contact pages.
 
-## Run locally
-
-Open `index.html` directly in your browser, or serve the folder:
-
-```bash
-python3 -m http.server 8080
-```
-
-Then visit `http://localhost:8080`.
 
 ## Structure
 
